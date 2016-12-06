@@ -80,3 +80,12 @@ root
 |  |  |  +--<datestamp>
 |  |  |     +--metadata.tsv
 ```
+
+## `create_loadfile`
+`create_loadfile` is used to create data freezes (loadfiles), which associate samples with each annotation in a matrix format suitable for analyses or for upload to an analysis engine such as Firehose or FireCloud.
+
+## `sample_report`
+`sample_report` creates GDAC-style Nozzle reports detailing the diced data.
+
+## `gdc_ls`
+`gdc_ls` queries the GDC api and lists available cases, files, and projects.
