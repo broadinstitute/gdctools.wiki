@@ -61,3 +61,22 @@ root
 |  +--<project>
 ```
 
+## `gdc_dice`
+
+`gdc_dice` converts the raw data downloaded in a mirror into a common format recognized by GDAC algorithms, with one file per sample per data type. Raw files that span more than one sample are split up, in a process referred to as "dicing". A dicing can only be performed on a successful mirror, and will have the same datestamp. Where the datestamps are stored is a configuration option. Since the two have the same datestamp, we can easily compare metadata between the mirror and dicer.
+
+### Dice file structure
+
+```
+root
++--<program>
+|  +--<project>
+|  |  +--<annotation>
+|  |  +--<annotation>
+|  |  +--<annotation>
+|  |  |  +--data.txt
+|  |  |  +--data.txt
+|  |  +--<metadata>
+|  |  |  +--<datestamp>
+|  |  |     +--metadata.tsv
+```
