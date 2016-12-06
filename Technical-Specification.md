@@ -41,6 +41,23 @@ TCGA-UVMTHCA: TCGA-UVM,TCGA-THCA
 
 ## `gdc_mirror`
 
-`gdc_mirror` retrieves files from the GDC, and can be configured to retrieve very specific sets of data, such as only CNV data for TCGA-ACC.
+`gdc_mirror` retrieves files from the GDC, and can be configured to retrieve very specific sets of data, such as only CNV data for TCGA-ACC, or only a particular set of cases. The mirror queries the GDC api for a list of files and metadata, then downloads each file into an organized directory structure on disk.
 
+### Mirror file structure
+
+```
+root
++--<program>
+|  +--<project>
+|  |  +--<data_category>
+|  |  |  +--<data_type>
+|  |  |  |  +--data.txt
+|  |  |  |  +--data.txt
+|  |  |  +--<data_type>
+|  |  |  +--<data_type>
+|  |  |  +--<metadata>
+|  |  |     +--metadata.json
+|  |  +--<data_category>
+|  +--<project>
+```
 
