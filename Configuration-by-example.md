@@ -1,0 +1,1 @@
+Documentation on all of the gdctools configuration options
