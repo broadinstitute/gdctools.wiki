@@ -50,4 +50,4 @@ In addition to the root dir, you can add a txt file that lists samples to ignore
 Similar to the loadfiles, you can `BLACKLIST` certain files and link redactions with the `REDACTIONS_DIR`
 
 ### `[aggregates]`
-A common request at the Broad is to create aggregate datasets. For example, an oncologist studying brain cancers might be interested in both GBM (glioblastoma multiforme) and LGG (Lower Grade Glioma). This section allows you to define aggregate projects by specifying a name, and the projects they consist of. In this example, an aggregate is created by combining THCA & UVM.
+A common request at the Broad is to create aggregate datasets. For example, an oncologist studying brain cancers might be interested in both GBM (glioblastoma multiforme) and LGG (Lower Grade Glioma). This section allows you to define aggregate projects by specifying a name, and the projects they consist of. In this example, an aggregate is created by combining ACC & OV.
