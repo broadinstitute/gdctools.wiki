@@ -1,10 +1,7 @@
 
-# gdctools
-Python and UNIX CLI utilities to simplify interaction with the [NIH/NCI Genomics Data Commons](https://gdc.cancer.gov/).
+# Welcome to the GDCtools Wiki pages
 
-Corresponding Author: Michael S. Noble  (mnoble@broadinstitute.org)
-Contributing Authors: Timothy DeFreitas (timdef@broadinstitute.org)
-                      David Heiman      (dheiman@broadinstitute.org)
+GDCtools is a set of Python and UNIX CLI utilities to simplify interaction with the [NIH/NCI Genomics Data Commons](https://gdc.cancer.gov/).
 
 The Genomics Data Commons (GDC) is the next-generation storage warehouse for
 genomic data.  It was inspired by lessons learned and technologies developed
