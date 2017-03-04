@@ -29,13 +29,13 @@ REDACTIONS_DIR: %(ROOT_DIR)s/redactions
 BLACKLIST: %(ROOT_DIR)s/config/blacklist.tsv
 
 [aggregates]
-TCGA-UVMTHCA: TCGA-UVM,TCGA-THCA
+TCGA-ACCOV: TCGA-ACC,TCGA-OV
 ```
 
 Note that there are some common options, as well as options specific to a particular gdctool, as well as a way to specify aggregate cohorts (projects). Let's examine each section individually:
 
 ### `[DEFAULT]`
-This section lists options common to all gdctools. `ROOT_DIR` is the enclosing folder where data will be stored (though this can be overridden by each tool). Note that `%(ROOT_DIR)` evaluates to the root directory, allowing other config options to make relative paths, such as `%(ROOT_DIR)/mirror`. `LOG_DIR` & `REFERENCE_DIR` specify where tool execution logs & reference data will be stored, respectively. `PROJECTS`, `PROGRAMS`, & `CASES` allow you to filter which data is retrieved from the GDC. In the above example, we limit to a couple dozen TCGA cases from 5 different TCGA cohorts. The `DATESTAMPS` provides a quick way to check what dates are present for a given set of gdctool data (i.e when a mirror, dicer, etc. was run with this config).
+This section lists options common to all gdctools. `ROOT_DIR` is the enclosing folder where data will be stored (though this can be overridden by each tool). Note that `%(ROOT_DIR)` evaluates to the root directory, allowing other config options to make relative paths, such as `%(ROOT_DIR)/mirror`. `LOG_DIR` & `REFERENCE_DIR` specify where tool execution logs & reference data will be stored, respectively. `PROJECTS`, `PROGRAMS`, & `CASES` allow you to filter which data is retrieved from the GDC. In this example, we simplify and shorten the runtime of `make test` by choosing only 2 patients from each of 4 cohorts (ACC, LAML, OV, and SKCM): 1 blood tumor (TB), 1 MET (TM) and 2 primaries (TP). The `DATESTAMPS` provides a quick way to check what dates are present for a given set of gdctool data (i.e when a mirror, dicer, etc. was run with this config).
 
 ### `[mirror]`
 You can change where the mirror root directory is with `DIR`, and the logs with `LOG_DIR`.
