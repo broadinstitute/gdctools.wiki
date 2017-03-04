@@ -69,67 +69,42 @@ In addition, note that file metadata is stored in a special folder and is stampe
 Finally, here is an abbreviated version of the directory structure produced when the gdctools smoketests are run:
 
 ```
-mirror/
+mirror
 └── TCGA
-    ├── TCGA-CHOL
+    ├── TCGA-ACC
     │   ├── Biospecimen
     │   │   └── Biospecimen_Supplement
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-4G-AAZR.71c929b8-af88-4fc7-bc35-a18c54c1b9c5.xml
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-4G-AAZR.71c929b8-af88-4fc7-bc35-a18c54c1b9c5.xml.md5
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W5-AA2G.19a04cf2-3610-486d-ba37-55a0b0f45e9d.xml
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W5-AA2G.19a04cf2-3610-486d-ba37-55a0b0f45e9d.xml.md5
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W5-AA30.48a7951c-58c2-4bb4-9c8e-bf25a7bbc378.xml
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W5-AA30.48a7951c-58c2-4bb4-9c8e-bf25a7bbc378.xml.md5
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W6-AA0S.11221f71-7acb-4dc7-948d-212ef109978a.xml
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-W6-AA0S.11221f71-7acb-4dc7-948d-212ef109978a.xml.md5
-    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-ZH-A8Y1.a3153085-83c3-46ae-bd99-924c6a40caeb.xml
-    │   │       └── nationwidechildrens.org_biospecimen.TCGA-ZH-A8Y1.a3153085-83c3-46ae-bd99-924c6a40caeb.xml.md5
+    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-OR-A5K2.2fde5970-89ee-46d3-ad62-8172804ca952.xml
+    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-OR-A5K2.2fde5970-89ee-46d3-ad62-8172804ca952.xml.md5
+    │   │       ├── nationwidechildrens.org_biospecimen.TCGA-OR-A5L1.2c6c5c9b-2ac1-46aa-83ef-401cb9e20bfc.xml
+    │   │       └── nationwidechildrens.org_biospecimen.TCGA-OR-A5L1.2c6c5c9b-2ac1-46aa-83ef-401cb9e20bfc.xml.md5
     │   ├── Clinical
     │   │   └── Clinical_Supplement
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-4G-AAZR.b2216109-fde8-4ea8-8aaf-9aee5893ead9.xml
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-4G-AAZR.b2216109-fde8-4ea8-8aaf-9aee5893ead9.xml.md5
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W5-AA2G.167ccfb5-1229-4870-bda6-6b90363fb4aa.xml
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W5-AA2G.167ccfb5-1229-4870-bda6-6b90363fb4aa.xml.md5
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W5-AA30.fe90b8c3-3100-41ba-a39e-40d3144c9d96.xml
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W5-AA30.fe90b8c3-3100-41ba-a39e-40d3144c9d96.xml.md5
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W6-AA0S.02608799-2075-4089-aef4-143647a12265.xml
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-W6-AA0S.02608799-2075-4089-aef4-143647a12265.xml.md5
-    │   │       ├── nationwidechildrens.org_clinical.TCGA-ZH-A8Y1.a0bc5b52-c32b-47cd-9962-e52eb60707bd.xml
-    │   │       └── nationwidechildrens.org_clinical.TCGA-ZH-A8Y1.a0bc5b52-c32b-47cd-9962-e52eb60707bd.xml.md5
+    │   │       ├── nationwidechildrens.org_clinical.TCGA-OR-A5K2.e3e4a2d6-e5d6-46ec-8cef-d5b15ca4d9e4.xml
+    │   │       ├── nationwidechildrens.org_clinical.TCGA-OR-A5K2.e3e4a2d6-e5d6-46ec-8cef-d5b15ca4d9e4.xml.md5
+    │   │       ├── nationwidechildrens.org_clinical.TCGA-OR-A5L1.dba7fa86-f439-4d98-8bc0-b5879dac0acc.xml
+    │   │       └── nationwidechildrens.org_clinical.TCGA-OR-A5L1.dba7fa86-f439-4d98-8bc0-b5879dac0acc.xml.md5
+    │   ├── Copy_Number_Variation
+    │   │   ├── Copy_Number_Segment
+    │   │   │   ├── BLAIN_p_TCGA_282_304_b2_N_GenomeWideSNP_6_D05_1348482.grch38.seg.a774d500-8c68-4071-a3b1-328f346b417c.txt
 ...
     │   └── metadata
-    │       ├── 2016_12_13
-    │       │   └── metadata.TCGA-CHOL.2016_12_13.json
-    │       └── 2017_02_08
-    │           └── metadata.TCGA-CHOL.2017_02_08.json
+    │       ├── 2017_03_03
+    │       │   └── metadata.TCGA-ACC.2017_03_03.json
+    │       └── 2017_03_04
+    │           └── metadata.TCGA-ACC.2017_03_04.json
     ├── TCGA-LAML
     │   ├── Biospecimen
     │   │   └── Biospecimen_Supplement
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2906.92bc9f18-1fc7-4651-a6d4-9fa2adf84a24.xml
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2906.92bc9f18-1fc7-4651-a6d4-9fa2adf84a24.xml.md5
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2954.c8fefb15-7ae2-475b-985c-3c645d3d3375.xml
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2954.c8fefb15-7ae2-475b-985c-3c645d3d3375.xml.md5
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2963.0baaa689-2ccb-4138-8bc9-98bab391f655.xml
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2963.0baaa689-2ccb-4138-8bc9-98bab391f655.xml.md5
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2979.4d46cdb4-10d2-432d-bede-f3d3dc6ec713.xml
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2979.4d46cdb4-10d2-432d-bede-f3d3dc6ec713.xml.md5
-    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-3006.71299d55-edac-46f0-8a1a-51faaa28b447.xml
-    │   │       └── genome.wustl.edu_biospecimen.TCGA-AB-3006.71299d55-edac-46f0-8a1a-51faaa28b447.xml.md5
+    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2850.b4eb4ea4-73d4-4251-a2d8-8743de531dbf.xml
+    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2850.b4eb4ea4-73d4-4251-a2d8-8743de531dbf.xml.md5
+    │   │       ├── genome.wustl.edu_biospecimen.TCGA-AB-2959.2a69a436-a351-49c1-8c61-c70fa95f171b.xml
+    │   │       └── genome.wustl.edu_biospecimen.TCGA-AB-2959.2a69a436-a351-49c1-8c61-c70fa95f171b.xml.md5
     │   ├── Clinical
     │   │   └── Clinical_Supplement
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2906.e0b515aa-ce92-4433-9041-1077dabc2942.xml
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2906.e0b515aa-ce92-4433-9041-1077dabc2942.xml.md5
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2954.45c83293-669b-4660-865e-ae9eb14881d7.xml
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2954.45c83293-669b-4660-865e-ae9eb14881d7.xml.md5
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2963.bc41601c-0dec-4201-a973-66c12637b2d4.xml
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2963.bc41601c-0dec-4201-a973-66c12637b2d4.xml.md5
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2979.3d2fdc32-13fb-43e4-b4f8-8a21718c906b.xml
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2979.3d2fdc32-13fb-43e4-b4f8-8a21718c906b.xml.md5
-    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-3006.19503c8d-539b-48d5-aa41-627ae3317238.xml
-    │   │       └── genome.wustl.edu_clinical.TCGA-AB-3006.19503c8d-539b-48d5-aa41-627ae3317238.xml.md5
-...
-    │   └── metadata
-    │       └── 2017_02_08
-    │           └── metadata.TCGA-LAML.2017_02_08.json
+    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2850.0583920c-278c-42db-a4cb-f75c0b2a6306.xml
+    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2850.0583920c-278c-42db-a4cb-f75c0b2a6306.xml.md5
+    │   │       ├── genome.wustl.edu_clinical.TCGA-AB-2959.db8d976c-6207-4f58-8656-4c00887d8800.xml
+    │   │       └── genome.wustl.edu_clinical.TCGA-AB-2959.db8d976c-6207-4f58-8656-4c00887d8800.xml.md5
 ...
 ```
