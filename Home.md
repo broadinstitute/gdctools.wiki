@@ -10,7 +10,8 @@ in the hope of extending them to a wide range of future genomics projects funded
 National Cancer Institute (NCI) of the National Institutes of Health (NIH).
 
 This GDCtools package is the offshoot of efforts at the Broad Institute to
-connect the Firehose pipeline developed in TCGA to use the GDC as its primary
+connect the [GDAC Firehose pipeline and portal](http://firebrowse.org)
+developed in TCGA to use the GDC as its primary
 source of data.  The ultimate goal of this package, though, goes beyond simply
 connecting Firehose to the GDC: we aim to provide a set of Python bindings and
 UNIX cli wrappers to the GDC application programming interface (API) that are
