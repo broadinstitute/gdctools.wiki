@@ -1,6 +1,6 @@
 # `gdc_dice`
 
-`gdc_dice` transforms the raw data files from a `gdc_mirror` and organizes them into a more analysis friendly format. During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs), into one-file-per-sample, so that aggregations can be made across any sample set. It also ensures consistency of file formats within a data type.  Note that presently this tool requires *matplotlib* to be installed on your system.
+`gdc_dice` transforms the raw data files from a `gdc_mirror` and organizes them into a more analysis friendly format. During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs), into one-file-per-sample, so that aggregations can be made across any sample set. It also ensures consistency of file formats within a data type, and maintains persistent metadata so that files which have already been locally diced need not be diced again. Note that presently this tool requires *matplotlib* to be installed on your system.
 
 ## Usage
 
