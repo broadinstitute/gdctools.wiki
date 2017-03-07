@@ -66,7 +66,7 @@ In addition, note that file metadata is stored in a special folder and is stampe
 
 ### Example: TCGA smoketest
 
-Finally, here is an abbreviated version of the directory structure produced when the gdctools smoketests are run:
+Finally, here is an abbreviated version of the directory structure produced when the gdctools `make test` is run:
 
 ```
 mirror
