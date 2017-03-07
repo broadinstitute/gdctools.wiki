@@ -1,6 +1,6 @@
 # `gdc_mirror`
 
-`gdc_mirror` provides a flexible mechanism for downloading data from the GDC. The mirror can download the data whole-sale, or filter to very specific criteria such as one particular case or data category. The resulting data is organized in a human-readable directory structure.
+`gdc_mirror` provides a flexible mechanism for downloading data from the GDC. The mirror can download the data whole-sale, or filter to very specific criteria such as one particular case or data category. The resulting data is organized in a human-readable directory structure, with persistent metadata so that files which are already in the local mirror need not be downloaded again.
 
 ## Usage
 ```
