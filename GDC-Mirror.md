@@ -111,4 +111,4 @@ The GDC offers both [harmonized](https://gdc.cancer.gov/about-data/gdc-data-harm
 * Ensures that api requests are routed to the GDC legacy API
 * Which ensures that legacy program data are returned (e.g. TCGA HG19)
 * Turns OFF strict file processing: returned data files are thus mirrored "as is," i.e. verbatim, regardless of file type (or extension), with no UUID inserted into names of mirrored files
-* Prohibits subsequent processing, e.g. dicing: the GDCtools suite ONLY supports MIRRORING of legacy, nothing else
+* Prohibits subsequent processing, e.g. dicing: the GDCtools suite ONLY supports MIRRORING of legacy data, nothing else
