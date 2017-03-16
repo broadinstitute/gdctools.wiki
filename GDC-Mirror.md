@@ -1,6 +1,6 @@
 # `gdc_mirror`
 
-The `gdc_mirror` tool provides a flexible mechanism for downloading data from the GDC. The mirror can download the data whole-sale, or filter to very specific criteria such as one particular case or data category. The resulting data is organized in a human-readable directory structure, with persistent metadata so that files which are already in the local mirror need not be downloaded again.  By default this tool will mirror harmonized data from the GDC, but [legacy data](https://gdc-portal.nci.nih.gov/legacy-archive) may be also mirrored by specifying the `-LEGACY` flag.
+The `gdc_mirror` tool provides a simple but flexible mechanism for downloading data from the GDC, supporting retrieval either in bulk or filtered to very specific criteria such as a single case or data category. The mirrored data is organized in a human-readable directory structure, with persistent metadata so that files which are already in the local mirror need not be downloaded again.  By default this tool will mirror harmonized data from the GDC, but [legacy data](https://gdc-portal.nci.nih.gov/legacy-archive) may be also mirrored by specifying the `-LEGACY` flag.
 
 ## Usage
 ```
