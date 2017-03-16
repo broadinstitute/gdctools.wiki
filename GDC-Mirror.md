@@ -1,6 +1,6 @@
 # `gdc_mirror`
 
-`gdc_mirror` provides a flexible mechanism for downloading data from the GDC. The mirror can download the data whole-sale, or filter to very specific criteria such as one particular case or data category. The resulting data is organized in a human-readable directory structure, with persistent metadata so that files which are already in the local mirror need not be downloaded again.
+The `gdc_mirror` tool provides a flexible mechanism for downloading data from the GDC. The mirror can download the data whole-sale, or filter to very specific criteria such as one particular case or data category. The resulting data is organized in a human-readable directory structure, with persistent metadata so that files which are already in the local mirror need not be downloaded again.  By default this tool will mirror harmonized data from the GDC, but [legacy data](https://gdc-portal.nci.nih.gov/legacy-archive) may be also mirrored by specifying the `-LEGACY` flag.
 
 ## Usage
 ```
@@ -8,12 +8,12 @@ gdc_mirror [-c Config] [OPTIONS]
 
 Options:
   -h, --help            show this help message and exit
-  --verbose             set verbosity level [None]
+  --verbose             Each time specified, increment verbosity level [None]
   --version             show program's version number and exit
-  -l LOG_DIR, --log-dir LOG_DIR
-                        Folder to store logfiles
   -c CONFIG [CONFIG ...], --config CONFIG [CONFIG ...]
                         One or more configuration files
+  -l LOG_DIR, --log-dir LOG_DIR
+                        Directory where logfiles will be written
   -g program [program ...], --programs program [program ...]
                         Process data ONLY from these GDC programs
   -p project [project ...], --projects project [project ...]
@@ -25,16 +25,14 @@ Options:
   -d category [category ...], --data-categories category [category ...]
                         Mirror only these data categories. Many data
                         categories have spaces, use quotes to delimit
+  -L, --LEGACY          Retrieve legacy data (e.g. TCGA HG19), instead of data
+                        harmonized at the GDC (the default)
   -w WORKFLOW_TYPE, --workflow-type WORKFLOW_TYPE
                         Mirror only data of thisworkflow type
   -f, --force-download  Download files even if already mirrored locally. (DO
                         NOT use during incremental mirroring)
-
 ```
-Note that there are numerous options for filtering, including project, program, case id, & workflow type. These options can also be written in a config file, to facilitate automation. 
-
-For more details on the config file format, see this [wiki page](https://github.com/broadinstitute/gdctools/wiki/Configuration-by-example).
-
+Note that to facilitate automation these options can also be saved in a [configuration file, as described here](https://github.com/broadinstitute/gdctools/wiki/Configuration-by-example).
 
 ## Mirror Directory structure
 
