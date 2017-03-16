@@ -109,6 +109,6 @@ mirror
 ### Legacy Data
 The GDC offers both [harmonized](https://gdc.cancer.gov/about-data/gdc-data-harmonization) and [legacy](https://gdc-portal.nci.nih.gov/legacy-archive) data, and by default the GDCtools suite will retrieve and process the (newer) harmonized data. As a convenience, however, the *gdc_mirror* tool offers a `-LEGACY`flag, which when specified has the following effects:
 * Ensures that api requests are routed to the GDC legacy API
-* Ensuring that legacy program data are returned (e.g. TCGA HG19)
+* Which ensures that legacy program data are returned (e.g. TCGA HG19)
 * Turns OFF strict file processing: returned data files are thus mirrored "as is," i.e. verbatim, regardless of file type (or extension), with no UUID inserted into names of mirrored files
 * Prohibits subsequent processing, e.g. dicing: the GDCtools suite ONLY supports MIRRORING of legacy, nothing else
