@@ -106,3 +106,5 @@ mirror
     │   │       └── genome.wustl.edu_clinical.TCGA-AB-2959.db8d976c-6207-4f58-8656-4c00887d8800.xml.md5
 ...
 ```
+### Legacy Data
+The GDC offers both [harmonized](https://gdc.cancer.gov/about-data/gdc-data-harmonization) and [legacy](https://gdc-portal.nci.nih.gov/legacy-archive), and by default the GDCtools suite will retrieve harmonized data. However, by specifying `-LEGACY`flag to *gdc_mirror* you 
