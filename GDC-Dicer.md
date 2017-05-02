@@ -1,6 +1,11 @@
 # `gdc_dice`
 
-`gdc_dice` transforms the raw data files from a `gdc_mirror` and organizes them into a more analysis friendly format. During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs), into one-file-per-sample, so that aggregations can be made across any sample set. It also ensures consistency of file formats within a data type, and maintains persistent metadata so that files which have already been locally diced need not be diced again. One practical benefit of `gdc_dice` is that it can restore project-specific IDs to the data: for example, [examine this file of segmented TCGA SNP6 data](https://portal.gdc.cancer.gov/files/26114a8d-274d-453f-b828-5a96a2f277e7) at the GDC, and notice that the Sample identifier for each segment (the first column)
+`gdc_dice` transforms the raw data files from a `gdc_mirror` into an [analysis-ready form](https://confluence.broadinstitute.org/display/GDAC/Rationale) that can be immediately fed to algorithmic codes without further preparation or interpretation (a potentially substantial time savings). During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs) into one-file-per-sample, ensuring uniform consistency of file formats within a data type, and maintaining persistent metadata so that files which have already been locally diced need not be diced again.   One practical benefit of this is that new superset or subset cohorts can be formed very easily, often with a single line in a [GDCtools config file](https://github.com/broadinstitute/gdctools/blob/master/config/tcga.cfg) such as
+```
+[aggregates]
+TCGA-COADREAD: TCGA-COAD,TCGA-READ 
+```
+which is used to build a colorectal aggregate cohort from the individual TCGA colon and rectal cohorts.  Another practical benefit of `gdc_dice` is that it can restore project-specific IDs to the data: for example, [examine this file of segmented TCGA SNP6 data](https://portal.gdc.cancer.gov/files/26114a8d-274d-453f-b828-5a96a2f277e7) at the GDC, and notice that the Sample identifiers for each segment (the first column)
 ```
 BUBBY_p_TCGA_b89_105_SNP_N_GenomeWideSNP_6_B10_777548	1	3301765	49960870	25127	-0.0257
 ```
