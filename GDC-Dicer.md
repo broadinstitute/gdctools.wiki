@@ -1,6 +1,14 @@
 # `gdc_dice`
 
-`gdc_dice` transforms the raw data files from a `gdc_mirror` and organizes them into a more analysis friendly format. During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs), into one-file-per-sample, so that aggregations can be made across any sample set. It also ensures consistency of file formats within a data type, and maintains persistent metadata so that files which have already been locally diced need not be diced again. Note that presently this tool requires *matplotlib* to be installed on your system.
+`gdc_dice` transforms the raw data files from a `gdc_mirror` and organizes them into a more analysis friendly format. During this process, the dicer performs a variety of preprocessing steps, including splitting multiple-sample files (such as MAFs), into one-file-per-sample, so that aggregations can be made across any sample set. It also ensures consistency of file formats within a data type, and maintains persistent metadata so that files which have already been locally diced need not be diced again. One practical benefit of `gdc_dice` is that it can restore project-specific IDs to the data: for example, [examine this file of segmented TCGA SNP6 data](https://portal.gdc.cancer.gov/files/26114a8d-274d-453f-b828-5a96a2f277e7) at the GDC, and notice that the Sample identifier for each segment (the first column)
+```
+BUBBY_p_TCGA_b89_105_SNP_N_GenomeWideSNP_6_B10_777548	1	3301765	49960870	25127	-0.0257
+```
+have essentially no meaning outside the center which originally generated the data.  After dicing, however, these segments are now identifiable by their TCGA project case ID
+```
+TCGA-CM-6171-01A-11D-1649-01                            1       3301765 49960870        25127   -0.0257
+```
+which is much more useful for tracking and analysis (especially associations between data types and/or clinical phenotypes).
 
 ## Usage
 
