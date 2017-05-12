@@ -1,6 +1,6 @@
 # `create_loadfile`
 
-Though `gdc_dice` significantly normalizes the GDC data, it can be hard to pass these files to analysis tools such as Firehose or FireCloud. Such systems require a _loadfile_, a tab-delimited text file that describes the relationship between entities (samples), annotations (attributes), and data files. Such a file can be useful in other ways, however, such as denoting a set of data used by a particular working group, as _freeze lists_ did for TCGA AWGs. `create_loadfile` performs this utility on diced GDC data.
+Though `gdc_dice` significantly normalizes the GDC data, one still needs a mechanism for defining a snapshot of data (or freeze) and/or loading the data into downstream analysis systems, such as Firehose or FireCloud. This is where a _loadfile_ comes in to play: a tab-delimited text file that describes the relationship between entities (samples), annotations (attributes), and data files. Such a file can be useful in other ways, however, such as denoting a set of data used by a particular working group, as _freeze lists_ did for TCGA AWGs. `create_loadfile` performs this utility on diced GDC data.
 
 ## Usage
 
