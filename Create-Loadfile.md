@@ -5,7 +5,7 @@ Though `gdc_dice` significantly normalizes the GDC data, it can be hard to pass 
 ## Usage
 
 ```
-gdc_dice [-c CONFIG [CONFIG ...]] [OPTIONS] [datestamp]
+gdc_loadfile [-c CONFIG [CONFIG ...]] [OPTIONS] [datestamp]
 
 options:
   datestamp             Use GDC data for a specific date. If omitted, the
