@@ -44,6 +44,5 @@ Again, configuration options are shared with the dicer. For more details on the 
 |CHOL-W5-AA2G-NB|CHOL-W5-AA2G|NB|TCGA-W5-AA2G-10|/dice/TCGA/TCGA-CHOL/CNV__snp6/TCGA-W5-AA2G-10A-01D-A419-01.0679dcba-7ae6-4afe-8e1c-6162ee12ba49.txt|/dice/TCGA/TCGA-CHOL/CNV__unfiltered__snp6/TCGA-W5-AA2G-10A-01D-A419-01.edecdd0a-4994-4543-a49d-1e9fb1c021fa.txt|
 |CHOL-W5-AA2G-TP|CHOL-W5-AA2G|TP|TCGA-W5-AA2G-01|/dice/TCGA/TCGA-CHOL/CNV__snp6/TCGA-W5-AA2G-01A-11D-A416-01.285e7ce9-8463-4923-869c-dc9cc0408bb6.txt|/dice/TCGA/TCGA-CHOL/CNV__unfiltered__snp6/TCGA-W5-AA2G-01A-11D-A416-01.6d183f76-b5cd-456c-8657-a1b55ee4bcb5.txt|
 
-Documentation on the semantics of FireCloud loadfiles can be found [here](https://software.broadinstitute.org/firecloud/guide/topic?name=firecloud-basics#uploading-and-downloading-data).
-
+Documentation on the semantics of FireCloud loadfiles can be found [here](https://software.broadinstitute.org/firecloud/documentation/topic?name=firecloud-help-topics#data-model).
 For TCGA cohorts, `create_loadfile` will also generate loadfiles describing sample set relations, such as CHOL-W5-AA2G-TP being part of the CHOL-TP sample set. The loadfile directory is also broken up by project, and by date, similar to the dicer and mirror.
