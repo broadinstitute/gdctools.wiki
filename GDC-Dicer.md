@@ -135,3 +135,14 @@ dice
             ├── TCGA-D3-A3C7-06A-11R-A18X-13.2ed535ab-cc10-4947-aa63-aa707d995e53.txt
             └── TCGA-EE-A3J8-06A-11R-A20E-13.1f884b90-738e-4c86-8574-d9372d0bd070.txt                                                                                     
 ```
+
+## Normalization methods
+
+The dicer emits files in one of two major formats, 1) MAGE-Tab data matrix format, and 2) a row-oriented TSV format.  
+
+The MAGE-Tab data matrix format is used in cases where there is a uniform number of data values for each sample, as is the case for array data.  The file contains one or more header columns, followed by one or more data columns for the sample.  The file has two header rows, the first containing sample names and the second giving the data type.  When the sample files are later merged, there is only one set of header columns in the file, followed by the data columns for each sample; the samples are distinguished by the samplenames given in the first row.
+
+The row-oriented TSV format is used where there is a variable number of data values for each sample, such as copy-number seg files or mRNA isoform splice sites.  There is one row per data point, which includes the sample name in addition to other metadata and data.  The first row is a header row, giving the field names.  When the sample files are later merged, there is only one header row followed by rows from all of the data files; the samples are distinguished by the sample name field on each line.
+
+### Methylation 
+Methylation data is converted to MAGE-Tab.  A header row is added to specify the sample names.  In addition, the one column that contains the actual data is moved to be the final column.
