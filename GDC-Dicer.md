@@ -138,7 +138,7 @@ dice
 
 ## Normalization methods
 
-The dicer emits files in one of two major formats, 1) MAGE-Tab data matrix format, and 2) a row-oriented TSV format.  
+The dicer emits files in one of two major formats, 1) MAGE-Tab data matrix format, and 2) a row-oriented TSV format.  The actual data values are not altered.
 
 The MAGE-Tab data matrix format is used in cases where there is a uniform number of data values for each sample, as is the case for array data.  The file contains one or more header columns, followed by one or more data columns for the sample.  The file has two header rows, the first containing sample names and the second giving the data type.  When the sample files are later merged, there is only one set of header columns in the file, followed by the data columns for each sample; the samples are distinguished by the samplenames given in the first row.
 
