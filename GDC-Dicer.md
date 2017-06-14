@@ -154,10 +154,10 @@ The row-oriented TSV format is used where there is a variable number of data val
 
 Example of row-oriented TSV format
 
-Samplename | Chromosome | Position | myDataType
---- | --- | --- | ---
-TCGA-01-2345-678-901-2345-67 | 1 | 99999 | 3.45
-TCGA-01-2345-678-901-2345-67 | 2 | 88888 | 2.34
+Samplename | Probe | Chromosome | Position | myDataType
+--- | --- | --- | --- | ---
+TCGA-01-2345-678-901-2345-67 | probe 123 | 1 | 99999 | 3.45
+TCGA-01-2345-678-901-2345-67 | probe 456 | 2 | 88888 | 2.34
 
 
 
