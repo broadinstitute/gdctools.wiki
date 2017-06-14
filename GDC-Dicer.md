@@ -142,6 +142,13 @@ The dicer emits files in one of two TSV formats, 1) MAGE-Tab data matrix format,
 
 The [MAGE-Tab data matrix format](http://www.biomedcentral.com/1471-2105/7/489) is used in cases where there is a uniform number of data values for each sample, as is the case for array data.  The file contains one or more header columns, followed by one or more data columns for the sample.  The file has two header rows, the first containing sample names and the second giving the data type.  When the sample files are later merged, there is only one set of header columns in the file, followed by the data columns for each sample; the samples are distinguished by the samplenames given in the first row.  While this format is less general than the row-oriented TSV format, it is more compact for data with a uniform number of data points for each sample.
 
+
+Hybridization REF |  | | TCGA-01-2345-678-901-2345-67
+--- | --- | --- | ---
+Composite Element REF | Chromosome | Position | RPKM
+probe123 | 1 | 99999 | 3.45
+probe456 | 2 | 88888 | 2.34
+
 The row-oriented TSV format is used where there is a variable number of data values for each sample, such as copy-number seg files or mRNA isoform splice sites.  There is one row per data point, which includes the sample name in addition to other metadata and data.  The first row is a header row, giving the field names.  When the sample files are later merged, there is only one header row followed by rows from all of the data files; the samples are distinguished by the sample name field on each line.  This format is more general than the MAGE-Tab data matrix format, and more compact when there are wide variations in the number of data points per sample; this format is similar to the schema used by BigQuery.
 
 ### Methylation 
