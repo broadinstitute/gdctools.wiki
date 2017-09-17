@@ -9,10 +9,10 @@ The runtime configuration (or more simply *configuration*) of each GDCtool is th
 
 in order of increasing precedence (CLI flags being highest, i.e. setting ```--cases <something>``` at the command line will override a ```CASES:``` entry in a configuration file).  After scoping the values of every configuration variable each tool then intersects the *explicitly-supplied* and *implicitly-derived* values to ultimately decide what to process (e.g. cases/projects/programs to download, dice, etc).  Implicit values for configuration variables are derived from explicit values as follows:
 
- - explicitly specifying a case implicitly specifies the project & program to which it belongs
- - explicitly specifying a project implicitly specifies the program to which it belongs
- - explicitly specifying ONLY a program selects all projects & cases within that program
- - explicitly specifying ONLY a project selects all cases for that project AND the program in which its offered
+ - specifying a case implies selection of the project & program to which it belongs
+ - specifying a project implies selection of the program to which it belongs
+ - specifying ONLY a program implicitly specifies all projects & cases within that program
+ - specifying ONLY a project implicitly specifies all cases for that project AND the program to which it belongs
 
 As concrete example, consider the config file snippet
 ```
