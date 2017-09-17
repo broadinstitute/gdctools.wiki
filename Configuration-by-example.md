@@ -1,25 +1,25 @@
-Most of the tools in this repository support a large number of options, and specifying all of them at the command line can get tedious and error prone. To simplify that process, each tool also accepts a configuration file with  common syntax & options. This page explains how the hierarchy of default values, configuration files and command line flags interoperate, and how the tools decide which cases/projects/programs etc they will operate upon during execution.  We highlight sections of a [config file taken directly from the repository](https://github.com/broadinstitute/gdctools/blob/master/tests/tcgaSmoketest.cfg) and discuss how it is used within the [regression test Makefile](https://github.com/broadinstitute/gdctools/blob/master/tests/Makefile).
+Most of the tools in this repository support a large number of options, and specifying all of them at the command line can get tedious and error prone. To simplify that process, each tool also accepts a configuration file with  common syntax & options. This page explains how the hierarchy of default values, configuration files and command line flags interoperate, and how the tools use them to decide which cases/projects/programs etc to operate upon during execution.  We highlight sections of a [config file taken directly from the repository](https://github.com/broadinstitute/gdctools/blob/master/tests/tcgaSmoketest.cfg) and discuss how it is used within the [regression test Makefile](https://github.com/broadinstitute/gdctools/blob/master/tests/Makefile).
 
 ## How The Runtime Configuration is Determined
-The runtime configuration of each GDCtool is the cumulative state describing how each tool will operate.  Using *gdc_mirror* as an example, the runtime configuration (or more simply *configuration) defines the cases, projects or programs of data that will downloaded, where it will be written, et cetera.
-
-The configuration for each GDCtool comes from several SCOPES:
+The runtime configuration (or more simply *configuration*) of each GDCtool is the cumulative state describing how each tool will operate.  Using *gdc_mirror* as an example, the configuration defines the cases, projects or programs of data that will downloaded, where it will be written, et cetera.  The configuration for each GDCtool comes from several *scopes*:
 
   - built in defaults
   - configuration files
   - command line flags
 
-in order of increasing precedence (CLI flags highest). For example, setting --cases <something> at the command line will override a CASES: entry in a configuration file.  After scoping the values of each configuration variable, each tool then intersects the cases/projects/programs values to ultimately decide what to process (i.e. what samples to mirror/download, dice, etc).  noting that
+in order of increasing precedence (CLI flags being highest, i.e. setting ```--cases <something>``` at the command line will override a ```CASES:``` entry in a configuration file).  After scoping the values of every configuration variable each tool then intersects the *explicitly-supplied* and *implicitly-derived* values to ultimately decide what to process (e.g. cases/projects/programs to download, dice, etc).  Implicit values for configuration variables are derived from explicit values as follows:
 
- - explicitly specified cases implicitly constrain projects & programs
- - explicitly specified projects implicitly constrains programs
+ - explicitly specifying a case implicitly specifies the project & program to which it belongs
+ - explicitly specifying a project implicitly specifies the program to which it belongs
+ - explicitly specifying ONLY a program selects all projects & cases within that program
+ - explicitly specifying ONLY a project selects all cases for that project AND the program in which its offered
 
-and using intersection here to adjudicate.  Also note that specifying
-
- - only a program selects all projects & cases within that program
- - only a project selects all cases for that project (w/in 1 program)
-
-Finally, nearly all GDCtools utilities need at least 1 case, project or program to be specified as a prerequisite to nominal operation.
+As concrete example, consider the config file snippet
+```
+PROJECTS: TCGA-ACC, TCGA-LAML
+CASES: TCGA-OR-A5L1,TCGA-OR-A5K2,TCGA-IG-A3YB,TCGA-L5-A4OI,TCGA-AB-2959,TCGA-AB-2850,TCGA-D3-A3C7,TCGA-EE-A3J8
+```
+The CASES variable specifies that 8 TCGA cases should be processed, which happen to 2 cases from each of the TCGA-ACC, TCGA-LAML, TCGA-ESCA and TCGA-SKCM projects, respectively; while the PROJECTS variable indicates that 2 TCGA projects should be processed.  If this were part of a config file supplied to *gdc_mirror*, then the intersection rule would limit the projects it downloads to only 2 and result in only 4 cases being downloaded.  If we supplied the exact same config file to *gdc_dice* but also specified the ```--projects TCGA-ACC``` command line flag, then only 1 project and 2 cases would be diced.  Finally, note that nearly all GDCtools utilities need at least 1 case, project or program to be specified as a prerequisite to nominal operation.
 
 ## Example Configuration File 
 ```
