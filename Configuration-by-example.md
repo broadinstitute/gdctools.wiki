@@ -1,4 +1,4 @@
-Most of the tools in this repository support a large number of options, and specifying all of them as command line flags can get tedious and error prone. To simplify that process, each tool also accepts a [configuration file](https://docs.python.org/2/library/configparser.html#module-ConfigParser) in which the respective command line flag appears as a configuration variable. This page explains how the hierarchy of default values, configuration files and command line flags interoperate, and how the tools use them to decide which cases/projects/programs etc to operate upon during execution.  We highlight sections of a [config file taken directly from the repository](https://github.com/broadinstitute/gdctools/blob/master/tests/tcgaSmoketest.cfg) and discuss how it is used within the [regression test Makefile](https://github.com/broadinstitute/gdctools/blob/master/tests/Makefile).
+Most of the tools in this repository support a large number of options, and specifying all of them as command line flags can get tedious and error prone. To simplify that process, each tool also accepts a [configuration file](https://docs.python.org/2/library/configparser.html#module-ConfigParser) in which the respective command line flag appears as a configuration variable. This page explains how the hierarchy of default values, configuration files and command line flags interoperate, and how the tools use them to decide which cases/projects/programs etc to operate upon during execution.  We highlight sections of a [config file excerpted directly from the repository](https://github.com/broadinstitute/gdctools/blob/master/tests/tcgaSmoketest.cfg) and discuss how it is used within the [regression test Makefile](https://github.com/broadinstitute/gdctools/blob/master/tests/Makefile).
 
 ## How The Runtime Configuration is Determined
 The runtime configuration (or more simply *configuration*) of each GDCtool is the cumulative state describing how each tool will operate.  Using *gdc_mirror* as an example, the configuration defines the cases, projects or programs of data that will downloaded, where it will be written, et cetera.  The configuration for each GDCtool comes from several *scopes*:
@@ -50,7 +50,7 @@ REDACTIONS_DIR: %(ROOT_DIR)s/redactions
 BLACKLIST: %(ROOT_DIR)s/config/blacklist.tsv
 
 [aggregates]
-TCGA-ACCOV: TCGA-ACC,TCGA-OV
+TCGA-ACCSKCM: TCGA-ACC,TCGA-SKCM
 ```
 
 Observe that many command line flags (and their corresponding config file variables) are shared by most of the tools, but some tools also offer options that pertain only to their execution.  Each command line flag supported  by a tool can also be set as a variable of the same name, within a config file section with the same name as the tool.  Finally, note that to enhance readability here we will use the terms ```option```, ```config variable```, ```variable``` and ```command line flag``` interchangeably. 
