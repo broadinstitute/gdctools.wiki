@@ -7,7 +7,7 @@ The runtime configuration (or more simply *configuration*) of each GDCtool is th
   - configuration files
   - command line flags
 
-in order of increasing precedence (CLI flags being highest, i.e. setting ```--cases <something>``` at the command line will override a ```CASES:``` entry in a configuration file).  After scoping the values of every configuration variable each tool then intersects the *explicitly-supplied* and *implicitly-derived* values to ultimately decide what to process (e.g. cases/projects/programs to download, dice, etc).  Implicit values for configuration variables are derived from explicit values as follows:
+in order of increasing precedence (CLI flags being highest, i.e. setting ```--cases <something>``` at the command line will override a ```CASES:``` entry in a configuration file).  After scoping the values of every configuration variable, each tool then intersects the *explicitly-supplied* and *implicitly-derived* values to ultimately decide what to process (e.g. cases/projects/programs to download, dice, etc).  Implicit values for configuration variables are derived from explicit values as follows:
 
  - specifying a case implies selection of the project & program to which it belongs
  - specifying a project implies selection of the program to which it belongs
